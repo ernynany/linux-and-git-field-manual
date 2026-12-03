@@ -2,7 +2,7 @@
 
 LFCS, RHCSA and RHCE study notes and workplace reference, published as an [mdBook](https://rust-lang.github.io/mdBook/).
 
-**Read it online:** https://ernynany.github.io/linux-field-manual/
+**Read it online:** https://ernynany.github.io/linux-and-git-field-manual/
 
 ## Layout
 
