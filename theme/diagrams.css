@@ -1,0 +1,34 @@
+/* Colours for the inline SVG diagrams. Light themes first, dark themes below,
+   so every diagram follows the theme picked with the paintbrush button. */
+:root {
+  --dg-ink: #1f2328;
+  --dg-quiet: #57606a;
+  --dg-axis: #6e7781;
+  --dg-grid: #c8d1da;
+  --dg-c1: #0969da;
+  --dg-c2: #bc4c00;
+  --dg-warn: #9a6700;
+}
+
+.coal, .navy, .ayu {
+  --dg-ink: #e6edf3;
+  --dg-quiet: #a6b0bb;
+  --dg-axis: #8b949e;
+  --dg-grid: #4b5560;
+  --dg-c1: #58a6ff;
+  --dg-c2: #f0883e;
+  --dg-warn: #d29922;
+}
+
+figure.diagram {
+  margin: 1.5em 0;
+  overflow-x: auto;
+}
+
+figure.diagram svg {
+  display: block;
+  width: 100%;
+  max-width: 760px;
+  min-width: 520px;
+  height: auto;
+}
