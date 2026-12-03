@@ -8,9 +8,9 @@ src = "src"
 [output.html]
 default-theme = "light"
 preferred-dark-theme = "navy"
-git-repository-url = "https://github.com/ernynany/linux-field-manual"
-edit-url-template = "https://github.com/ernynany/linux-field-manual/edit/main/{path}"
-site-url = "/linux-field-manual/"
+git-repository-url = "https://github.com/ernynany/linux-and-git-field-manual"
+edit-url-template = "https://github.com/ernynany/linux-and-git-field-manual/edit/main/{path}"
+site-url = "/linux-and-git-field-manual/"
 additional-css = ["theme/diagrams.css"]
 
 [output.html.fold]
