@@ -1,6 +1,16 @@
 # Summary
 
-[Introduction](README.md)
+[**Introduction**](README.md)
+
+
+
+[**Linux Boot Process**](README-BOOT-PROCESS.md)
+
+
+
+[**Linux File System Hierarchy**](README-FILE-SYSTEM.md)
+
+
 
 # Getting started
 
@@ -199,6 +209,14 @@
     - [The master command index](13-exam-drills/08-the-master-command-index.md)
     - [The week before, and the final checklist](13-exam-drills/09-the-week-before-and-the-final-checklist.md)
 
-# My notes
 
+# Cheatsheets
+- [Cheatsheets](14-cheatsheets/index.md)
+    - [Linux cheatsheet](14-cheatsheets/01-Linux_command_cheat_sheet.md)
+    - [Git cheatsheet](14-cheatsheets/02-Git_cheatsheet.md)
+    - [Docker cheatsheet](14-cheatsheets/03-Docker_cheatsheet.md)
+    - [Kubernetes cheatsheet](14-cheatsheets/04-Kubernetes_cheatsheet.md)
+
+
+# My notes
 - [My notes](notes/index.md)
