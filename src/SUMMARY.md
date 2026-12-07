@@ -3,15 +3,6 @@
 [**Introduction**](README.md)
 
 
-
-[**Linux Boot Process**](README-BOOT-PROCESS.md)
-
-
-
-[**Linux File System Hierarchy**](README-FILE-SYSTEM.md)
-
-
-
 # Getting started
 
 - [Start here](01-start-here/index.md)
@@ -211,11 +202,25 @@
 
 
 # Cheatsheets
+
 - [Cheatsheets](14-cheatsheets/index.md)
-    - [Linux cheatsheet](14-cheatsheets/01-Linux_command_cheat_sheet.md)
-    - [Git cheatsheet](14-cheatsheets/02-Git_cheatsheet.md)
-    - [Docker cheatsheet](14-cheatsheets/03-Docker_cheatsheet.md)
-    - [Kubernetes cheatsheet](14-cheatsheets/04-Kubernetes_cheatsheet.md)
+    - [Linux cheatsheet](14-cheatsheets/01-Linux-command-cheatsheet.md)
+    - [Git cheatsheet](14-cheatsheets/02-Git-command-cheatsheet.md)
+
+
+# Boot process
+
+- [Boot process](15-boot-process/index.md)
+    - [The complete boot process](15-boot-process/01-linux-boot-process.md)
+
+
+
+# File system hierarchy
+
+- [File system hierarchy](16-file-system/index.md)
+    - [The Linux file system hierarchy](16-file-system/01-linux-file-system.md)
+    
+
 
 
 # My notes

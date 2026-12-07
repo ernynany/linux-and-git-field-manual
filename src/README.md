@@ -1,10 +1,11 @@
 # Linux Engineering & Certification Field Manual
 
-Everything needed to pass **LFCS**, **RHCSA (EX200)** and **RHCE (EX294)**, and to run Linux at work: concepts explained first, then every command for that area, with the Debian/Ubuntu and Red Hat/RHEL form of each given side by side wherever they differ.
+This manual was inspired by my personal notes while preparing for the **LFCS**, a distro-agnostic and practical Linux certification exam. It has since grown to cover **RHCSA** and **RHCE**, and to be a practical reference for running Linux at work and for certification purposes. It is not a book to read from cover to cover, but a reference to dip into when you need to understand a concept or find the right command.
+
 
 ## How this book is organised
 
-The manual is thirteen chapters in five parts. Each chapter opens with its concepts and vocabulary, then the commands that act on them, then the traps that cost marks in the exam and cause outages at work.
+The manual is Sixteen chapters in eight parts. Each chapter opens with its concepts and vocabulary, then the commands that act on them, then the traps that cost marks in the exam and cause outages at work.
 
 | Part | Chapters |
 | --- | --- |
@@ -12,7 +13,7 @@ The manual is thirteen chapters in five parts. Each chapter opens with its conce
 | Foundations | 2. Essential commands · 3. Text processing · 4. Automation |
 | System administration | 5. Users & groups · 6. Boot & systemd · 7. Software · 8. Storage · 9. Networking · 10. Security |
 | Beyond the basics | 11. Containers & VMs · 12. Performance |
-| Exam preparation | 13. Exam drills |
+| Exam preparation | 13. Exam drills | Cheatsheets | 14. Cheatsheets | Boot Process | 15. Boot process | File system hierarchy | 16. File system hierarchy |
 
 Studying for LFCS by domain rather than by chapter? The [LFCS objective map](01-start-here/lfcs-objective-map.md) lists every objective in the current blueprint with links to the sections that cover it.
 
@@ -45,3 +46,8 @@ No family comment means the command is identical on both. `<angle brackets>` mar
 - **RHCSA:** everything except the Ansible half of Automation, with Security read in full.
 - **RHCE:** Automation is the exam. Read it alongside Performance and the service sections of Networking.
 - **A problem at work right now:** go straight to the chapter, then to its troubleshooting section. Every chapter ends with one.
+
+
+
+
+Author: [Nosa Obamwonyi](www.linkedin.com/in/nosa-obamwonyi-9874b296)
